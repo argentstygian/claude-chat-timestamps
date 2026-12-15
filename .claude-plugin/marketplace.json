@@ -1,5 +1,6 @@
 {
   "name": "claude-chat-timestamps",
   "owner": { "name": "argentstygian" },
+  "metadata": { "description": "A Claude Code mod that shows the date and time under every message in the transcript." },
   "plugins": [{ "name": "chat-timestamps", "source": "./" }]
 }
