@@ -1,0 +1,7 @@
+{
+  "name": "chat-timestamps",
+  "version": "0.1.0",
+  "description": "Shows the date and time under every user and Claude message in the transcript, including in resumed sessions.",
+  "author": { "name": "argentstygian", "url": "https://github.com/argentstygian" },
+  "license": "MIT"
+}

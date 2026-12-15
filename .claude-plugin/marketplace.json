@@ -1,0 +1,5 @@
+{
+  "name": "claude-chat-timestamps",
+  "owner": { "name": "argentstygian" },
+  "plugins": [{ "name": "chat-timestamps", "source": "./" }]
+}
